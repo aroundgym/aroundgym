@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>어라운드짐 구산역점 | 200평 여성전용 프리미엄 핏 스튜디오</title>
+  <meta name="description" content="남 눈치 보지 않고 당당하게 운동하는 200평 여성 전용 공간. 천국의 계단 5대 무대기, 1인 프라이빗 샤워실, 12월 연말 감사제 1개월 9,900원 선착순 30명!">
+  
+  <!-- Pretendard Web Font -->
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+  <style>
+    :root {
+      --bg-cream: #FBF9F6;
+      --bg-white: #FFFFFF;
+      --bg-warm-light: #F5EFEB;
+      --card-border: #EAE3DC;
+      --text-main: #1D1917;
+      --text-muted: #786F66;
+      --text-light: #A39A90;
+      --brand-terracotta: #D8563F;
+      --brand-hover: #C04732;
+      --brand-light: #FDF1EE;
+      --brand-dark: #2A2421;
+      --badge-bg: #FEE7E2;
+      --badge-text: #C03E26;
+      --shadow-sm: 0 2px 8px rgba(35, 25, 20, 0.04);
+      --shadow-md: 0 8px 24px rgba(35, 25, 20, 0.07);
+      --shadow-lg: 0 16px 36px rgba(35, 25, 20, 0.1);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+      word-break: keep-all;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header Nav */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(251, 249, 246, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(234, 227, 220, 0.7);
+      padding: 14px 0;
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand-logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .brand-logo span {
+      color: var(--brand-terracotta);
+    }
+    .nav-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 40px 0 28px;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--brand-light);
+      color: var(--brand-terracotta);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      margin-bottom: 18px;
+      border: 1px solid rgba(216, 86, 63, 0.15);
+    }
+    .hero-title {
+      font-size: 1.95rem;
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: -0.8px;
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+      font-weight: 400;
+    }
+    .btn-main {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      background: var(--brand-terracotta);
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 18px 24px;
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      box-shadow: 0 10px 22px rgba(216, 86, 63, 0.28);
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-main:hover {
+      background: var(--brand-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(216, 86, 63, 0.35);
+    }
+    .hero-subtext {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-top: 10px;
+    }
+
+    /* Hero Main Visual / Video */
+    .hero-visual-wrap {
+      margin: 28px 0 16px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      box-shadow: var(--shadow-md);
+      position: relative;
+      background: #1C1917;
+    }
+    .hero-visual-img, .hero-visual-video {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-visual-pill {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background: rgba(29, 25, 23, 0.85);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hero-visual-pill span {
+      width: 8px;
+      height: 8px;
+      background: #4ade80;
+      border-radius: 50%;
+    }
+
+    /* Key Specs Ticker */
+    .key-specs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 24px 0 36px;
+    }
+    .spec-card {
+      background: var(--bg-white);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-sm);
+      padding: 14px 8px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .spec-number {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--brand-terracotta);
+      display: block;
+      margin-bottom: 2px;
+    }
+    .spec-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Section Headers */
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      line-height: 1.35;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .section-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    /* Problem Section */
+    .problem-section {
+      padding: 36px 0;
+    }
+    .problem-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .problem-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--bg-white);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .problem-icon {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #FEE7E2;
+      color: #C03E26;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+    .problem-text {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    /* Solution Features Section */
+    .features-section {
+      padding: 40px 0;
+    }
+    .feature-card {
+      background: var(--bg-white);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .feature-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .feature-body {
+      padding: 22px;
+    }
+    .feature-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--bg-warm-light);
+      color: var(--text-main);
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      margin-bottom: 10px;
+    }
+    .feature-title {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+    .feature-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Dedicated Facility Tour / Gallery Section */
+    .gallery-section {
+      padding: 44px 0;
+      background: var(--bg-warm-light);
+      border-top: 1px solid var(--card-border);
+      border-bottom: 1px solid var(--card-border);
+      margin: 20px 0;
+    }
+    .gallery-filter-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+      scrollbar-width: none;
+    }
+    .gallery-filter-bar::-webkit-scrollbar {
+      display: none;
+    }
+    .filter-btn {
+      flex-shrink: 0;
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      background: var(--bg-white);
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--brand-terracotta);
+      color: #fff;
+      border-color: var(--brand-terracotta);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .gallery-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .gallery-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .gallery-thumb-wrap {
+      position: relative;
+      width: 100%;
+      height: 160px;
+      background: #EAE3DC;
+      overflow: hidden;
+    }
+    .gallery-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .gallery-card:hover .gallery-thumb-wrap img {
+      transform: scale(1.05);
+    }
+    .gallery-caption {
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .gallery-tag-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: var(--bg-warm-light);
+      color: var(--text-muted);
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Lightbox Modal */
+    .lightbox-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(18, 14, 12, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .lightbox-modal.active {
+      display: flex;
+    }
+    .lightbox-content {
+      max-width: 680px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+    }
+    .lightbox-img {
+      max-height: 75vh;
+      width: auto;
+      margin: 0 auto;
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .lightbox-caption-text {
+      color: #EDE8E3;
+      margin-top: 14px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .lightbox-close-btn {
+      position: absolute;
+      top: -40px;
+      right: 0;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 2rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    /* Special Offer / Pricing */
+    .offer-section {
+      padding: 40px 0;
+    }
+    .offer-card {
+      background: linear-gradient(135deg, #FFF9F7 0%, #FFFFFF 100%);
+      border: 2px solid var(--brand-terracotta);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(216, 86, 63, 0.12);
+      position: relative;
+      overflow: hidden;
+    }
+    .offer-ribbon {
+      position: absolute;
+      top: 14px;
+      right: -28px;
+      background: var(--brand-terracotta);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 32px;
+      transform: rotate(45deg);
+      letter-spacing: 0.5px;
+    }
+    .offer-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--brand-terracotta);
+      background: var(--brand-light);
+      padding: 4px 14px;
+      border-radius: var(--radius-full);
+      margin-bottom: 14px;
+    }
+    .offer-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .price-box {
+      margin: 20px 0;
+    }
+    .price-original {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      text-decoration: line-through;
+      margin-bottom: 2px;
+    }
+    .price-highlight {
+      font-size: 2.3rem;
+      font-weight: 900;
+      color: var(--brand-terracotta);
+      letter-spacing: -1px;
+    }
+    .price-highlight span {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    .offer-perks {
+      list-style: none;
+      text-align: left;
+      margin: 22px auto;
+      max-width: 320px;
+    }
+    .offer-perks li {
+      font-size: 0.9rem;
+      color: var(--text-main);
+      padding: 6px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .offer-perks li svg {
+      flex-shrink: 0;
+      color: var(--brand-terracotta);
+    }
+    .scarcity-alert {
+      background: #FFF4E5;
+      color: #944D04;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 10px;
+      border-radius: var(--radius-sm);
+      margin-top: 16px;
+    }
+
+    /* Social Proof / Reviews */
+    .reviews-section {
+      padding: 40px 0;
+    }
+    .review-card {
+      background: var(--bg-white);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .stars {
+      color: #F5A623;
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+    .review-quote {
+      font-size: 0.96rem;
+      font-weight: 500;
+      line-height: 1.6;
+      color: var(--text-main);
+      margin-bottom: 12px;
+    }
+    .reviewer-info {
+      font-size: 0.82rem;
+      color: var(--text-light);
+      font-weight: 600;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      padding: 40px 0;
+    }
+    .faq-item {
+      background: var(--bg-white);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-md);
+      margin-bottom: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 18px 20px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .faq-icon {
+      font-size: 1.2rem;
+      transition: transform 0.2s ease;
+      color: var(--text-muted);
+    }
+    .faq-answer {
+      display: none;
+      padding: 0 20px 18px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      border-top: 1px solid #FAF7F4;
+    }
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+      color: var(--brand-terracotta);
+    }
+
+    /* Final CTA & Lead Form */
+    .closing-section {
+      padding: 48px 0 80px;
+    }
+    .form-box {
+      background: var(--bg-white);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+      box-shadow: var(--shadow-md);
+    }
+    .location-banner {
+      background: var(--bg-warm-light);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+    .location-banner svg {
+      flex-shrink: 0;
+      color: var(--brand-terracotta);
+    }
+    .form-group {
+      margin-bottom: 16px;
+      text-align: left;
+    }
+    .form-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+    .form-input {
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 1rem;
+      border: 1.5px solid var(--card-border);
+      border-radius: var(--radius-sm);
+      background: var(--bg-cream);
+      outline: none;
+      transition: border-color 0.2s ease;
+      font-family: inherit;
+    }
+    .form-input:focus {
+      border-color: var(--brand-terracotta);
+      background: #fff;
+    }
+    .form-notice {
+      font-size: 0.78rem;
+      color: var(--text-light);
+      text-align: center;
+      margin-top: 14px;
+      line-height: 1.5;
+    }
+    .success-message {
+      display: none;
+      text-align: center;
+      padding: 24px 10px;
+    }
+    .success-icon {
+      width: 50px;
+      height: 50px;
+      background: #E8F5E9;
+      color: #2E7D32;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 1.5rem;
+      font-weight: 800;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--brand-dark);
+      color: #A8A19B;
+      padding: 32px 0 90px;
+      font-size: 0.78rem;
+      text-align: center;
+      line-height: 1.7;
+    }
+    footer strong {
+      color: #EDE8E3;
+    }
+
+    /* Mobile Sticky Bottom CTA */
+    .sticky-cta-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 99;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--card-border);
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.06);
+    }
+    .sticky-info {
+      text-align: left;
+    }
+    .sticky-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--brand-terracotta);
+    }
+    .sticky-price {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .sticky-btn {
+      background: var(--brand-terracotta);
+      color: #fff;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+    }
+
+    @media (min-width: 681px) {
+      .sticky-cta-bar {
+        display: none;
+      }
+      footer {
+        padding-bottom: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Brand Navigation -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <div class="brand-logo">
+        어라운드짐 <span>구산역점</span>
+      </div>
+      <div class="nav-badge">
+        100% 여성 전용
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        12월 연말 감사제 · 선착순 30명 한정
+      </div>
+      <h1 class="hero-title">
+        남 눈치 보지 않고 당당하게 운동하는<br>
+        200평 여성 전용 핏 스튜디오
+      </h1>
+      <p class="hero-subtitle">
+        레깅스만 입어도 편안한 100% 여성 전용 공간.<br>
+        천국의 계단 5대 무대기부터 호텔식 1인 프라이빗 샤워실까지,<br>
+        12월 연말 감사제로 <strong>첫 달 9,900원</strong>에 시작하세요.
+      </p>
+
+      <a href="#apply-form" class="btn-main">
+        [선착순 30명] 9,900원에 첫 달 시작하기
+      </a>
+      <p class="hero-subtext">⚡ 선착순 마감 시 사전 예고 없이 정상가로 전환됩니다.</p>
+
+      <!-- Hero Video Showcase -->
+      <div class="hero-visual-wrap">
+        <video class="hero-visual-video" autoplay muted loop playsinline poster="images/stepmill-cardio.jpg">
+          <source src="aroundgym.mp4" type="video/mp4">
+          브라우저가 동영상 재생을 지원하지 않습니다.
+        </video>
+        <div class="hero-visual-pill">
+          <span></span> 실제 매장 전경 영상 · 200평 여성 전용
+        </div>
+      </div>
+
+      <!-- Key Specs Bar -->
+      <div class="key-specs">
+        <div class="spec-card">
+          <span class="spec-number">200평</span>
+          <span class="spec-label">여성 전용 공간</span>
+        </div>
+        <div class="spec-card">
+          <span class="spec-number">5대</span>
+          <span class="spec-label">천국의 계단 무대기</span>
+        </div>
+        <div class="spec-card">
+          <span class="spec-number">6개</span>
+          <span class="spec-label">1인 단독 샤워실</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Problem & Empathy Section -->
+  <section class="problem-section">
+    <div class="container">
+      <h2 class="section-title">혹시 이런 시선 때문에<br>운동에 집중하기 불편하셨나요?</h2>
+      <p class="section-desc">많은 여성 회원님들이 공용 헬스장에서 겪었던 실제 고민입니다.</p>
+
+      <div class="problem-list">
+        <div class="problem-item">
+          <div class="problem-icon">!</div>
+          <div class="problem-text">
+            힙 운동이나 스쿼트할 때 뒤에서 쳐다볼까 봐 늘 레깅스 위에 반바지를 덧입고 눈치 보셨던 경험
+          </div>
+        </div>
+        <div class="problem-item">
+          <div class="problem-icon">!</div>
+          <div class="problem-text">
+            퇴근 후 가장 타고 싶은 '천국의 계단' 앞에서 줄 서서 눈치 보느라 시간만 허비했던 기억
+          </div>
+        </div>
+        <div class="problem-item">
+          <div class="problem-icon">!</div>
+          <div class="problem-text">
+            운동 후 땀 흘렸는데 북적이는 공용 샤워실이 찝찝하고 민망해 씻지도 못하고 집으로 향했던 번거로움
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Solution & Features Section (With Real Photos) -->
+  <section class="features-section">
+    <div class="container">
+      <h2 class="section-title">어라운드짐 구산역점이 드리는<br>3가지 특별한 자유</h2>
+      <p class="section-desc">오직 여성의 신체와 심리적 편안함에 맞춰 정성스럽게 설계했습니다.</p>
+
+      <!-- Feature 1: Pilates & Space -->
+      <div class="feature-card">
+        <img src="images/reformer-room.jpg" alt="6:1 리포머 그룹 필라테스 전용 룸" class="feature-img">
+        <div class="feature-body">
+          <span class="feature-tag">SPACE & PILATES</span>
+          <h3 class="feature-title">100% 여성 전용 200평 프리미엄 웰니스 공간</h3>
+          <p class="feature-desc">
+            남성 시선 0%! 여성 체형에 특화된 최고급 머신 완비. 리포머 및 체어&스프링보드 6:1 그룹룸과 1:1 개인룸까지 갖춰진 토탈 웰니스 스튜디오입니다.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 2: Cardio Zone -->
+      <div class="feature-card">
+        <img src="images/stepmill-cardio.jpg" alt="천국의 계단 5대 무대기 유산소 존" class="feature-img">
+        <div class="feature-body">
+          <span class="feature-tag">CARDIO ZONE</span>
+          <h3 class="feature-title">대기 없는 유산소 (스텝밀 5대 & 러닝머신 12대+)</h3>
+          <p class="feature-desc">
+            여성 회원님들이 가장 선호하는 스텝밀(천국의 계단)을 무려 5대나 구비했습니다. 눈치 보며 기다릴 필요 없이 언제든 최고의 칼로리 버닝을 즐기세요.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 3: Private Shower -->
+      <div class="feature-card">
+        <img src="images/private-shower.jpg" alt="호텔식 1인 단독 프라이빗 샤워실" class="feature-img">
+        <div class="feature-body">
+          <span class="feature-tag">PRIVATE SHOWER</span>
+          <h3 class="feature-title">호텔식 1인 단독 프라이빗 샤워실 6개소 완비</h3>
+          <p class="feature-desc">
+            남들과 함께 씻는 불편함은 이제 그만! 전 샤워룸 내 샴푸, 린스, 바디워시가 상시 구비되어 있어 가벼운 옷차림과 몸으로 편하게 오실 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Dedicated Facility Tour / Gallery Section -->
+  <section class="gallery-section">
+    <div class="container">
+      <h2 class="section-title">200평 여성 전용 시설 둘러보기</h2>
+      <p class="section-desc">사진을 클릭하면 큰 화면으로 생생한 실제 시설을 확인하실 수 있습니다.</p>
+
+      <!-- Category Filter Bar -->
+      <div class="gallery-filter-bar">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">전체 시설 (12)</button>
+        <button class="filter-btn" onclick="filterGallery('cardio', this)">유산소 & 머신</button>
+        <button class="filter-btn" onclick="filterGallery('pilates', this)">필라테스 & 스트레칭</button>
+        <button class="filter-btn" onclick="filterGallery('amenity', this)">샤워실 & 편의</button>
+      </div>
+
+      <!-- Photo Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- 1. Cardio -->
+        <div class="gallery-card" data-cat="cardio" onclick="openLightbox('images/stepmill-cardio.jpg', '천국의 계단(스텝밀) 5대 무대기 유산소 존')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/stepmill-cardio.jpg" alt="천국의 계단 5대">
+          </div>
+          <div class="gallery-caption">
+            <span>천국의 계단 5대 완비</span>
+            <span class="gallery-tag-pill">유산소</span>
+          </div>
+        </div>
+
+        <!-- 2. Reformer Room -->
+        <div class="gallery-card" data-cat="pilates" onclick="openLightbox('images/reformer-room.jpg', '6:1 그룹 리포머 전용 필라테스 룸')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/reformer-room.jpg" alt="리포머 룸">
+          </div>
+          <div class="gallery-caption">
+            <span>6:1 리포머 전용 룸</span>
+            <span class="gallery-tag-pill">필라테스</span>
+          </div>
+        </div>
+
+        <!-- 3. Springboard & Chair Room -->
+        <div class="gallery-card" data-cat="pilates" onclick="openLightbox('images/springboard-room.jpg', '6:1 체어 & 스프링보드 전용 룸')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/springboard-room.jpg" alt="체어 & 스프링보드 룸">
+          </div>
+          <div class="gallery-caption">
+            <span>체어 & 스프링보드 룸</span>
+            <span class="gallery-tag-pill">필라테스</span>
+          </div>
+        </div>
+
+        <!-- 4. Stretching Zone -->
+        <div class="gallery-card" data-cat="pilates" onclick="openLightbox('images/stretching-zone.jpg', '헬스 전용 독립 스트레칭 존 (폼롤러/매트 구비)')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/stretching-zone.jpg" alt="스트레칭 존">
+          </div>
+          <div class="gallery-caption">
+            <span>독립 스트레칭 존</span>
+            <span class="gallery-tag-pill">스트레칭</span>
+          </div>
+        </div>
+
+        <!-- 5. Private Shower -->
+        <div class="gallery-card" data-cat="amenity" onclick="openLightbox('images/private-shower.jpg', '호텔식 1인 프라이빗 샤워실 (샴푸/린스/바디워시 상시 완비)')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/private-shower.jpg" alt="1인 프라이빗 샤워실">
+          </div>
+          <div class="gallery-caption">
+            <span>1인 프라이빗 샤워실</span>
+            <span class="gallery-tag-pill">샤워실</span>
+          </div>
+        </div>
+
+        <!-- 6. Booty Builder -->
+        <div class="gallery-card" data-cat="cardio" onclick="openLightbox('images/booty-builder.jpg', '여성 선호 1위 힙 전문 부티빌더 머신')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/booty-builder.jpg" alt="부티빌더 힙 머신">
+          </div>
+          <div class="gallery-caption">
+            <span>부티빌더 힙 머신</span>
+            <span class="gallery-tag-pill">하체 머신</span>
+          </div>
+        </div>
+
+        <!-- 7. Weight Overview -->
+        <div class="gallery-card" data-cat="cardio" onclick="openLightbox('images/weight-overview.jpg', '200평대 프리미엄 머신 웨이트 공간 전경')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/weight-overview.jpg" alt="웨이트 공간 전경">
+          </div>
+          <div class="gallery-caption">
+            <span>200평 머신존 전경</span>
+            <span class="gallery-tag-pill">웨이트</span>
+          </div>
+        </div>
+
+        <!-- 8. DRAX Machines -->
+        <div class="gallery-card" data-cat="cardio" onclick="openLightbox('images/drax-machines.jpg', '최신식 최고급 DRAX 여성 체형 맞춤 머신')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/drax-machines.jpg" alt="최신 DRAX 머신">
+          </div>
+          <div class="gallery-caption">
+            <span>DRAX 최고급 머신</span>
+            <span class="gallery-tag-pill">웨이트</span>
+          </div>
+        </div>
+
+        <!-- 9. Rack Zone -->
+        <div class="gallery-card" data-cat="cardio" onclick="openLightbox('images/rack-zone.jpg', '프리웨이트 파워렉 & 덤벨 공간')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/rack-zone.jpg" alt="파워렉 공간">
+          </div>
+          <div class="gallery-caption">
+            <span>파워렉 & 프리웨이트</span>
+            <span class="gallery-tag-pill">웨이트</span>
+          </div>
+        </div>
+
+        <!-- 10. Reformer Entrance -->
+        <div class="gallery-card" data-cat="pilates" onclick="openLightbox('images/reformer-entrance.jpg', '프라이빗 리포머 룸 입구 및 인테리어')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/reformer-entrance.jpg" alt="리포머 룸 입구">
+          </div>
+          <div class="gallery-caption">
+            <span>리포머 룸 입구</span>
+            <span class="gallery-tag-pill">필라테스</span>
+          </div>
+        </div>
+
+        <!-- 11. Dual Cable & Weight -->
+        <div class="gallery-card" data-cat="cardio" onclick="openLightbox('images/weight-zone-2.jpg', '풀업 어시스트 및 듀얼 케이블 머신')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/weight-zone-2.jpg" alt="풀업 머신">
+          </div>
+          <div class="gallery-caption">
+            <span>풀업 & 케이블 머신</span>
+            <span class="gallery-tag-pill">웨이트</span>
+          </div>
+        </div>
+
+        <!-- 12. Brand Logo Wall -->
+        <div class="gallery-card" data-cat="amenity" onclick="openLightbox('images/logo-wall.jpg', '어라운드짐 앤 필라테스 시그니처 우드 월 로고')">
+          <div class="gallery-thumb-wrap">
+            <img src="images/logo-wall.jpg" alt="시그니처 로고 월">
+          </div>
+          <div class="gallery-caption">
+            <span>시그니처 우드 월</span>
+            <span class="gallery-tag-pill">인테리어</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal Container -->
+  <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button class="lightbox-close-btn" onclick="closeLightbox()">&times;</button>
+      <img src="" alt="" id="lightboxImg" class="lightbox-img">
+      <div class="lightbox-caption-text" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- 5. Special Offer / Pricing Section -->
+  <section class="offer-section">
+    <div class="container">
+      <div class="offer-card">
+        <div class="offer-ribbon">연말 감사제</div>
+        <div class="offer-badge">12월 특별 한정 프로모션</div>
+        <h2 class="offer-title">헬스 첫 이용 고객 1개월 파격 혜택</h2>
+
+        <div class="price-box">
+          <div class="price-original">정상가 120,000원 상당</div>
+          <div class="price-highlight">첫 달 9,900<span>원</span></div>
+        </div>
+
+        <ul class="offer-perks">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            200평 여성 전용 헬스 시설 자유 이용
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            천국의 계단 5대 무대기 유산소 존
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            호텔급 1인 단독 샤워실 & 어메니티 무료
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            초보자를 위한 전용 스트레칭 존 이용
+          </li>
+        </ul>
+
+        <div class="scarcity-alert">
+          ⏰ <strong>선착순 30명 한정</strong> (조기 마감 시 즉시 종료)
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Social Proof / Reviews -->
+  <section class="reviews-section">
+    <div class="container">
+      <h2 class="section-title">회원님들의 생생한 후기</h2>
+      <p class="section-desc">어라운드짐을 직접 경험하신 분들의 진솔한 이야기입니다.</p>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-quote">
+          "일반 헬스장에선 힙 운동할 때 남자분들 시선이 너무 신경 쓰였는데, 여긴 100% 여성 전용이라 레깅스만 입고도 마음 편히 땀 흘려요!"
+        </p>
+        <div class="reviewer-info">— 20대 직장인 회원 A님</div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-quote">
+          "퇴근하고 오면 천국의 계단 타려고 눈치 게임 하느라 지쳤는데, 여긴 5대나 있어서 바로 탈 수 있고 1인 샤워실에 어메니티까지 다 있어서 몸만 편하게 다녀요."
+        </p>
+        <div class="reviewer-info">— 30대 구산동 주민 B님</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="section-title">자주 묻는 질문</h2>
+      <p class="section-desc">궁금하신 점을 빠르게 해결해 드립니다.</p>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 헬스가 완전 처음인데 혼자 운동할 수 있을까요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          여성 맞춤 머신과 헬스 회원 전용 스트레칭 존이 마련되어 있어 초보자도 부담 없이 쉽고 안전하게 운동을 시작하실 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 헬스만 이용해도 샤워실과 편의시설을 모두 쓸 수 있나요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          물론입니다! 헬스 회원권만으로도 스텝밀 5대, 싸이클, 인클라인 러닝머신, 그리고 샴푸·린스·바디워시가 완비된 6개의 1인 프라이빗 샤워실을 자유롭게 이용하실 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Q. 9,900원 혜택에 추가 요금이나 숨겨진 조건이 있나요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          첫 이용 고객을 위한 12월 연말 감사제 선착순 프로모션으로, 추가 비용 강요 없이 정직하게 첫 달 9,900원에 이용하실 수 있습니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Final Closing & Lead Capture Form -->
+  <section class="closing-section" id="apply-form">
+    <div class="container">
+      <div class="form-box">
+        <h2 class="section-title" style="margin-bottom: 6px;">선착순 9,900원 혜택 신청</h2>
+        <p class="section-desc" style="margin-bottom: 20px;">
+          선착순 30명 한정! 지금 신청하고 편안한 운동을 시작하세요.
+        </p>
+
+        <!-- Location Banner -->
+        <div class="location-banner">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+          <div>
+            <strong>어라운드짐 구산역점</strong><br>
+            구산역 1번 출구 10m 위치 (스타벅스 건물)
+          </div>
+        </div>
+
+        <!-- Google Form Submission Setup -->
+        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted){showSuccess();}"></iframe>
+
+        <form id="leadForm" action="https://docs.google.com/forms/d/e/1FAIpQLSc6GPotgSwCvxYg0WfpxIAFFd7_j1ETJRHFHympT_Sg4HwY3g/formResponse" method="POST" target="hidden_iframe" onsubmit="return handleFormSubmit(event);">
+          <div class="form-group">
+            <label class="form-label" for="userName">이름</label>
+            <input class="form-input" type="text" id="userName" name="entry.1093406866" placeholder="홍길동" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="userPhone">연락처</label>
+            <input class="form-input" type="tel" id="userPhone" name="entry.1665220696" placeholder="010-1234-5678" pattern="[0-9\-]{10,14}" required>
+          </div>
+
+          <button type="submit" class="btn-main" id="submitBtn">
+            [선착순 30명] 9,900원 연말 감사 혜택 예약하기
+          </button>
+        </form>
+
+        <div id="successBox" class="success-message">
+          <div class="success-icon">✓</div>
+          <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 8px;">신청이 정상적으로 완료되었습니다!</h3>
+          <p style="font-size: 0.92rem; color: var(--text-muted);">
+            담당 매니저가 확인 후 입력해주신 연락처로 1영업일 이내에 개별 안내 연락을 드리겠습니다.
+          </p>
+        </div>
+
+        <p class="form-notice">
+          🔒 입력해주신 정보는 이벤트 신청 및 안내 상담 용도로만 안전하게 사용됩니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>어라운드짐 구산역점</strong> | 서울 은평구 구산역 1번 출구 10m 스타벅스 건물</p>
+      <p>© 2026 Around Gym. All rights reserved. 100% Women-Only Fitness Studio.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky CTA Bar -->
+  <div class="sticky-cta-bar">
+    <div class="sticky-info">
+      <div class="sticky-tag">선착순 30명 한정</div>
+      <div class="sticky-price">첫 달 9,900원</div>
+    </div>
+    <a href="#apply-form" class="sticky-btn">지금 예약하기</a>
+  </div>
+
+  <script>
+    var submitted = false;
+
+    // FAQ Accordion
+    function toggleFaq(btn) {
+      var item = btn.parentElement;
+      var isActive = item.classList.contains('active');
+      document.querySelectorAll('.faq-item').forEach(function(el) {
+        el.classList.remove('active');
+      });
+      if (!isActive) {
+        item.classList.add('active');
+      }
+    }
+
+    // Gallery Category Filter
+    function filterGallery(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(function(b) {
+        b.classList.remove('active');
+      });
+      btn.classList.add('active');
+
+      var cards = document.querySelectorAll('.gallery-card');
+      cards.forEach(function(card) {
+        if (category === 'all' || card.getAttribute('data-cat') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Lightbox Modal
+    function openLightbox(src, caption) {
+      var modal = document.getElementById('lightboxModal');
+      var img = document.getElementById('lightboxImg');
+      var cap = document.getElementById('lightboxCaption');
+      img.src = src;
+      cap.innerText = caption;
+      modal.classList.add('active');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.remove('active');
+    }
+
+    // Form submission
+    function handleFormSubmit(e) {
+      submitted = true;
+      var btn = document.getElementById('submitBtn');
+      if (btn) {
+        btn.innerText = '신청 접수 중...';
+        btn.style.opacity = '0.7';
+      }
+      return true;
+    }
+
+    function showSuccess() {
+      document.getElementById('leadForm').style.display = 'none';
+      document.getElementById('successBox').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
