@@ -775,8 +775,24 @@
       }
     }
   </style>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2647564955670836');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
 </head>
 <body>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2647564955670836&ev=PageView&noscript=1" /></noscript>
 
   <!-- Top Brand Navigation -->
   <header class="top-nav">
@@ -1246,6 +1262,26 @@
 
   <script>
     var submitted = false;
+    var viewContentTracked = false;
+    var leadTracked = false;
+
+    // Meta Pixel: Track ViewContent once when user scrolls >= 90%
+    function checkScrollDepth() {
+      if (viewContentTracked) return;
+      var scrollTop = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+      var viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+      var docHeight = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+      var scrollable = docHeight - viewportHeight;
+
+      if (scrollable > 0 && (scrollTop / scrollable) >= 0.9) {
+        viewContentTracked = true;
+        if (typeof fbq === 'function') {
+          fbq('track', 'ViewContent', { content_name: 'scroll_90_percent' });
+        }
+        window.removeEventListener('scroll', checkScrollDepth);
+      }
+    }
+    window.addEventListener('scroll', checkScrollDepth, { passive: true });
 
     // FAQ Accordion
     function toggleFaq(btn) {
@@ -1302,8 +1338,13 @@
     }
 
     function showSuccess() {
+      submitted = false;
       document.getElementById('leadForm').style.display = 'none';
       document.getElementById('successBox').style.display = 'block';
+      if (!leadTracked && typeof fbq === 'function') {
+        leadTracked = true;
+        fbq('track', 'Lead');
+      }
     }
   </script>
 </body>
